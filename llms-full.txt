@@ -11,7 +11,7 @@ _Head of Engineering · Strobe Labs_
 - Education: B.A. Computer Science & Mathematics, NYU
 - Writes: Zig, Rust, Go, Elixir
 
-I lead engineering at Strobe Labs in New York. I hired the team behind PerpCity, a perpetual futures exchange for real-world data. The three of us took it from the first commit to Arbitrum mainnet.
+I lead engineering at Strobe Labs in New York. I hired the team behind PerpCity, a perpetual futures exchange for real-world data. The three of us launched on Arbitrum mainnet and reached 60 markets and 19,000 trades in under six months.
 
 I still write production code. I built our oracle service in Rust and our liquidation bot in Zig. I also created eth.zig and contributed a division optimization to the Zig compiler.
 
@@ -106,8 +106,8 @@ _Technology Analyst, Quantitative Strategy · Jul 2016 – May 2018_
 
 Built automated regulatory tests and what-if simulations for portfolios spanning 900+ securities and over $25B in net assets, for prospective private wealth clients adopting quantitative strategies.
 
-### Certifications
-_Training and credentials_
+### Trophy Collection
+_2 trophies_
 - Parallel, Concurrent, and Distributed Programming in Java Specialization: Coursera · Issued Dec 2020 · Credential 993B2ZFSCAFP
 - CPR / AED / First Aid: American Red Cross · Issued Jan 2021 · Credential 00HA1QA
 
@@ -156,32 +156,12 @@ Step-by-step natural-language explanations of Lean 4 proofs, grounded in the goa
 
 ## Skills
 
-### Engineering leadership
-_Hiring, mentoring and project delivery_
-
-At Strobe Labs, I hired the engineering team and led the launch of PerpCity. Our team of three owns the trading platform and its production operations.
-
-At Dapper Labs, I coordinated contractors and mentored an intern and a junior engineer to launch the Unstaked Observer Node. At Talus Labs, I set up screening and onboarding for AI and protocol engineers.
-
-### Distributed systems
-_Consensus, fault tolerance, cryptography and performance_
-
-My work spans consensus algorithms, Byzantine fault tolerance, distributed databases and cryptographic systems.
-
-At Dapper Labs, I moved script execution and execution-data indexing onto staked Access Nodes, cutting traffic on the staked egress network by 80%.
-
-### Infrastructure & ML
-_AWS ECS, KMS, SageMaker, RunPod, ONNX and EZKL_
-
-I run 13 production services on AWS ECS at Strobe Labs. I built the pipeline that turns live data into on-chain prices using ONNX on SageMaker and RunPod GPUs.
-
-The oracle signs transactions with keys held in AWS KMS. We also tested EZKL proofs of inference on testnet.
-
-### Languages
-_Rust, Zig, Go, Elixir, Python and Java_
-
-I wrote the PerpCity oracle in Rust and the liquidation bot in Zig. Our public trading API runs on Elixir. My open-source work includes Go contributions to Flow and the eth.zig Ethereum library.
-- [GitHub](https://github.com/koko1123)
+### Skills
+_Leadership · Engineering · Infrastructure & ML · Languages_
+- Leadership: Hiring, mentoring, leading launches and running production systems at scale
+- Engineering: Consensus algorithms, Byzantine fault tolerance, distributed databases, cryptographic systems, measured performance work
+- Infrastructure & ML: AWS ECS, KMS, SageMaker, RunPod, ONNX, EZKL
+- Languages: Rust, Zig, Go, Elixir, Python, Java
 
 ## Education
 
@@ -204,3 +184,23 @@ _Chapter Chaplain · 2014 – 2015_
 - Dates: May 2014 – May 2015
 
 Responsible for members' personal growth and development and the organization's morale.
+
+## Links
+
+### LinkedIn
+_in/amlandeep-bhadra_
+
+Connect on LinkedIn.
+- [linkedin.com/in/amlandeep-bhadra](https://www.linkedin.com/in/amlandeep-bhadra/)
+
+### X
+_@baconeggnlean_
+
+Crypto, AI you can run yourself, and what I am building.
+- [x.com/baconeggnlean](https://x.com/baconeggnlean)
+
+### GitHub
+_koko1123_
+
+Code, experiments and side projects.
+- [github.com/koko1123](https://github.com/koko1123)
