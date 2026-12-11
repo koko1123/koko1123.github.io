@@ -11,13 +11,13 @@ _Head of Engineering · Strobe Labs_
 - Education: B.A. Computer Science & Mathematics, NYU
 - Writes: Zig, Rust, Go, Elixir
 
-Engineering lead based in New York. I run engineering at Strobe Labs, where a team of three took PerpCity, a perpetual futures exchange for real-world data, from first commit to Arbitrum mainnet.
+I lead engineering at Strobe Labs in New York. I hired the team behind PerpCity, a perpetual futures exchange for real-world data. The three of us took it from the first commit to Arbitrum mainnet.
 
-I also write open-source systems code: eth.zig, a Zig Ethereum library faster than alloy.rs on 18 of 26 benchmarks, and a compiler_rt division speedup merged into the Zig compiler.
+I still write production code. I built our oracle service in Rust and our liquidation bot in Zig. I also created eth.zig and contributed a division optimization to the Zig compiler.
 
-Before that: the execution engine for a layer 1 for AI agents at Talus Labs, the Flow protocol at Dapper Labs, and backend work at Audible, Twitter, and Goldman Sachs.
+Earlier, I worked on the execution engine at Talus Labs and led the Observer Node launch at Dapper Labs, where I mentored two engineers. Before that, I built backend systems at Audible, Twitter and Goldman Sachs.
 
-Studied Computer Science and Mathematics at NYU, where a minor in Studio Art left a lasting soft spot for interfaces that feel crafted. This site is one of them.
+I studied computer science and mathematics at NYU. My studio art minor is part of why I built this site around light and motion.
 - [LinkedIn](https://www.linkedin.com/in/amlandeep-bhadra/)
 - [GitHub](https://github.com/koko1123)
 - [X](https://x.com/baconeggnlean)
@@ -30,15 +30,15 @@ _Head of Engineering · Dec 2024 – Present_
 - Dates: Dec 2024 – Present
 - Location: New York, NY
 
-Took a perpetual futures exchange for real-world data from first commit to Arbitrum mainnet with a team of three, ahead of venture-backed competitors: 60 markets, 19,000 trades, and $760K in volume in under six months.
+I hired the engineering team at Strobe Labs and lead it today. Our team of three launched PerpCity, a perpetual futures exchange for real-world data, on Arbitrum. In under six months we reached 60 markets, 19,000 trades and $760K in volume.
 
-Built the inference pipeline behind the model-based indices: models scoring live data on SageMaker and RunPod GPUs via ONNX, publishing prices on-chain continuously, with zkML proofs of inference (EZKL) on testnet.
+I designed and run the production platform. Its 13 services on AWS ECS cover 51 oracle feeds, real-time indexing, streaming APIs and liquidations. With on-call paging in place, the trading app recorded 99.97% availability over 90 days.
 
-Designed and run the production platform: 13 services on AWS ECS covering an oracle network for 51 data feeds, a real-time indexer, streaming APIs, and liquidators, with KMS-held signing keys and paged on-call; 99.97% trading app availability over 90 days.
+I wrote the Rust oracle service, which sent over 1.3 million on-chain transactions through a pool of KMS-backed wallets using 26 MB of memory. I also built the liquidation bot in Zig and released eth.zig as open source.
 
-Shipped a public API platform for programmatic and AI-agent trading: an API in Elixir, a trade executor using policy-scoped session keys, and a CLI on npm.
+For model-based indices, I built a pipeline that scores live data with ONNX on SageMaker and RunPod GPUs and continuously publishes prices on-chain. We tested proofs of inference with EZKL on testnet.
 
-Hired and lead the engineering team while staying hands-on: wrote the oracle service in Rust (1.3M+ on-chain transactions sent through a load-balanced pool of KMS-held wallets, in 26 MB of memory) and the liquidation bot in Zig; created eth.zig, an open-source Zig Ethereum library.
+We opened trading to developers and AI agents through an Elixir API, a trade executor with policy-scoped session keys and a CLI on npm.
 - [eth.zig on GitHub](https://github.com/StrobeLabs/eth.zig)
 
 ### Talus Labs
@@ -106,8 +106,8 @@ _Technology Analyst, Quantitative Strategy · Jul 2016 – May 2018_
 
 Built automated regulatory tests and what-if simulations for portfolios spanning 900+ securities and over $25B in net assets, for prospective private wealth clients adopting quantitative strategies.
 
-### Trophy Collection
-_2 trophies_
+### Certifications
+_Training and credentials_
 - Parallel, Concurrent, and Distributed Programming in Java Specialization: Coursera · Issued Dec 2020 · Credential 993B2ZFSCAFP
 - CPR / AED / First Aid: American Red Cross · Issued Jan 2021 · Credential 00HA1QA
 
@@ -156,12 +156,32 @@ Step-by-step natural-language explanations of Lean 4 proofs, grounded in the goa
 
 ## Skills
 
-### Skills
-_Leadership · Engineering · Infrastructure & ML · Languages_
-- Leadership: Team building and management, engineering project management, bootstrapping, systems at scale
-- Engineering: Consensus algorithms, Byzantine fault tolerance, distributed databases, cryptographic systems, measured performance work
-- Infrastructure & ML: AWS ECS, KMS, SageMaker, RunPod, ONNX, EZKL
-- Languages: Rust, Zig, Go, Elixir, Python, Java
+### Engineering leadership
+_Hiring, mentoring and project delivery_
+
+At Strobe Labs, I hired the engineering team and led the launch of PerpCity. Our team of three owns the trading platform and its production operations.
+
+At Dapper Labs, I coordinated contractors and mentored an intern and a junior engineer to launch the Unstaked Observer Node. At Talus Labs, I set up screening and onboarding for AI and protocol engineers.
+
+### Distributed systems
+_Consensus, fault tolerance, cryptography and performance_
+
+My work spans consensus algorithms, Byzantine fault tolerance, distributed databases and cryptographic systems.
+
+At Dapper Labs, I moved script execution and execution-data indexing onto staked Access Nodes, cutting traffic on the staked egress network by 80%.
+
+### Infrastructure & ML
+_AWS ECS, KMS, SageMaker, RunPod, ONNX and EZKL_
+
+I run 13 production services on AWS ECS at Strobe Labs. I built the pipeline that turns live data into on-chain prices using ONNX on SageMaker and RunPod GPUs.
+
+The oracle signs transactions with keys held in AWS KMS. We also tested EZKL proofs of inference on testnet.
+
+### Languages
+_Rust, Zig, Go, Elixir, Python and Java_
+
+I wrote the PerpCity oracle in Rust and the liquidation bot in Zig. Our public trading API runs on Elixir. My open-source work includes Go contributions to Flow and the eth.zig Ethereum library.
+- [GitHub](https://github.com/koko1123)
 
 ## Education
 
@@ -184,23 +204,3 @@ _Chapter Chaplain · 2014 – 2015_
 - Dates: May 2014 – May 2015
 
 Responsible for members' personal growth and development and the organization's morale.
-
-## Links
-
-### LinkedIn
-_in/amlandeep-bhadra_
-
-Connect on LinkedIn.
-- [linkedin.com/in/amlandeep-bhadra](https://www.linkedin.com/in/amlandeep-bhadra/)
-
-### X
-_@baconeggnlean_
-
-Crypto, AI you can run yourself, and what I am building.
-- [x.com/baconeggnlean](https://x.com/baconeggnlean)
-
-### GitHub
-_koko1123_
-
-Code, experiments and side projects.
-- [github.com/koko1123](https://github.com/koko1123)
