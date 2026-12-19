@@ -8,6 +8,9 @@
 - Dapper Labs, Protocol Engineer (2022 - 2023): Flow protocol egress layer, Archive Node, Access Node script execution (80% less staked egress traffic), FLOW Coinbase listing.
 - Earlier: Audible, Harness Wealth, Twitter, Goldman Sachs.
 
+## Projects
+- [Impolite](https://impolite.io/) — Founder. Impolite compares answers from two low-cost AI models and sends disagreements to a stronger model.
+
 ## Open source
 - [eth.zig](https://github.com/StrobeLabs/eth.zig): creator. Zig Ethereum library, faster than alloy.rs on 18 of 26 benchmarks, listed in ethereum.org developer docs.
 - [Zig compiler PR #31381](https://codeberg.org/ziglang/zig/pulls/31381): compiler_rt udivmod large-divisor path, 11.5x faster (merged Mar 2026).

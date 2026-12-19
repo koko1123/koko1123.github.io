@@ -111,6 +111,16 @@ _2 trophies_
 - Parallel, Concurrent, and Distributed Programming in Java Specialization: Coursera · Issued Dec 2020 · Credential 993B2ZFSCAFP
 - CPR / AED / First Aid: American Red Cross · Issued Jan 2021 · Credential 00HA1QA
 
+## Projects
+
+### Impolite
+_AI inference · Founder_
+
+I started Impolite to find out when two cheaper AI models can do the work of a more expensive one.
+
+For tasks like matching an order to a product ID, Impolite asks two models independently. If they disagree, a stronger model steps in. Teams can run their own labeled examples to see what they’d save and which mistakes they’d make.
+- [impolite.io](https://impolite.io/)
+
 ## Open Source
 
 ### eth.zig

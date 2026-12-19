@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 256 256" role="img">
+<title>Impolite</title>
+<rect x="0" y="0" width="256" height="256" fill="#D5FF35"/><g transform="translate(6 19) scale(1)"><g transform="rotate(-11 120 120)">
+    <path fill="#101010" d="M35 73C20 52 23 20 32 6Q48 32 81 36C107 28 135 29 160 37Q193 30 211 6C218 34 216 57 205 75C218 90 227 109 227 131C227 181 183 218 120 218C57 218 13 183 13 132C13 108 22 88 35 73Z M55 79Q80 91 107 99C104 116 92 122 78 118C62 114 54 96 55 79Z M140 101Q161 95 190 81C185 116 149 130 140 101Z M38 126C71 151 148 159 206 117C199 161 161 193 112 189C76 186 48 165 38 126Z" fill-rule="evenodd"/>
+
+
+
+  </g></g>
+</svg>
